@@ -1,0 +1,20 @@
+{
+  "name": "ansi",
+  "package": "ansi",
+  "version": "1.0.0",
+  "title": "مكتبة ansi — مكتبة ansi للغة APL للغة APL",
+  "description": "مكتبة ansi للغة APL. كلمات عربية للغة APL تلف حزمة ansi.",
+  "entry": "ansi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ansi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ansi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ansi"
+}
