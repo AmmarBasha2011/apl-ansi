@@ -3,7 +3,7 @@
  "package": "ansi",
  "version": "1.0.0",
  "title": "مكتبة ansi للغة APL",
- "description": "مكتبة ansi للغة APL. كلمات عربية للغة APL تلف حزمة ansi.",
+ "description": "تحكم في مؤشر الطرفية ورسوماتها بأسماء عربية: توليد تسلسلات ANSI وأوامر OSC.",
  "entry": "ansi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
